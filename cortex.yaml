@@ -1,0 +1,16 @@
+openapi: 3.0.1
+info:
+  title: bradtest
+  description: Repository for Flask Application. Created Automatically!!
+  x-cortex-tag: bradtest
+  x-cortex-git:
+    github:
+      repository: cremerica/bradtest
+  x-cortex-owners:
+  - email: bradley.sauln@cortex.io
+    type: EMAIL
+  x-cortex-service-groups:
+  - flask
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.2
+    cortex-generated-timestamp: 2025-09-29T14:44:34.214874921
